@@ -5,7 +5,7 @@ Dependencies and requirements:
 * 150MB of empty space for Chromium.
 
 How to install:
-`npm init`
+`npm install`
 
 How to run:
 `node index.js`
